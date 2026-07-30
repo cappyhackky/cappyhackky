@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated header banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7B2FBE,100:FF6B35&height=200&section=header&text=Mohd%20Zishan%20Saifi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Computer%20Vision%20Engineer%20%7C%20Deep%20Learning%20%7C%20Real-Time%20AI%20Systems&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7B2FBE,100:FF6B35&height=200&section=header&text=Mohd%20Zishan%20Saifi&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20Engineer%20%7C%20Deep%20Learning%20%7C%20Real-Time%20AI%20Systems&descAlignY=58&descSize=16&animation=fadeIn" />
 
 <!-- Typing SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI+that+works+in+the+real+world.;98%25+accuracy+facial+recognition+at+scale.;24%2C000%2B+face+embeddings+in+production.;TensorRT+%7C+Triton+%7C+InsightFace+%7C+Milvus." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+AI+that+works+in+the+real+world.;98%25+accuracy+facial+recognition+at+scale.;80%2C000%2B+face+embeddings+in+production.;TensorRT+%7C+Triton+%7C+InsightFace+%7C+vLLM+%7C+Milvus" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -26,7 +26,7 @@
 ```python
 class MohdZeeshanSaifi:
     name       = "Mohd Zishan Saifi"
-    role       = "Computer Vision Engineer"
+    role       = "AI Engineer"
     location   = "Ghaziabad, UP, India"
     company    = "Global Infoventures Pvt. Ltd."
 
@@ -34,11 +34,10 @@ class MohdZeeshanSaifi:
         "Production-grade facial recognition systems",
         "Real-time deep learning inference at scale",
         "Vector search & embedding pipelines",
-        "Docker-based AI deployment & ERP integration",
+        "Self-hosted LLM & RAG systems for enterprise data",
     ]
 
-    currently  = "Building attendance systems with 98% accuracy @ 24K+ face embeddings"
-    learning   = ["LLM Agents", "Generative AI"]
+    shipped    = ["NL2SQL Voice Assistant", "RAG Document Assistant", "Facial Recognition based Attendance Systems"]
     contact    = "saifizeeshan895@gmail.com"
 ```
 
@@ -51,9 +50,9 @@ class MohdZeeshanSaifi:
 | 🎯 Metric | 📊 Value |
 |---|---|
 | Face Recognition Accuracy | **98%** in uncontrolled production environments |
-| Face Embeddings in Milvus DB | **24,000+** with sub-second lookup latency |
+| Face Embeddings in Milvus DB | **80,000+** with sub-second lookup latency |
 | Concurrent Camera Streams | **20+** CCTV / PTZ / Mobile feeds simultaneously |
-| Students Served | **~5,000** across university campuses |
+| Students Served | **~15,000** across university campuses |
 | Hardware | **NVIDIA DGX A100** (TensorRT FP16) |
 | NVIDIA DLI Certifications | **7** specialized AI & Edge certificates |
 
@@ -79,6 +78,14 @@ class MohdZeeshanSaifi:
   <img src="https://img.shields.io/badge/Triton%20Inference%20Server-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
   <img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white"/>
   <img src="https://img.shields.io/badge/DGX%20A100-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+</p>
+
+### 🧠 Generative AI & LLM
+<p>
+  <img src="https://img.shields.io/badge/vLLM-Self--Hosted%20LLMs-00D9FF?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-7B2FBE?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/NL2SQL-FF6B35?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Rasa-5A17EE?style=for-the-badge&logo=rasa&logoColor=white"/>
 </p>
 
 ### 🗄️ Vector Search & Databases
@@ -119,7 +126,7 @@ class MohdZeeshanSaifi:
 
 `InsightFace` `TensorRT` `Milvus` `Docker` `DeepStream`
 
-🎯 **98% accuracy** · 20+ streams · 24K embeddings
+🎯 **98% accuracy** · 20+ streams · 35K+ embeddings
 
 </td>
 <td width="33%" align="center">
@@ -127,8 +134,7 @@ class MohdZeeshanSaifi:
 ### 🎓 PTZ Classroom Attendance
 **Automated lecture-time face recognition**
 
-
-`PTZ Control` `InsightFace` `ERP Integration`
+`PTZ Control` `InsightFace` `Backend Integration`
 
 📸 **Auto presets** · Live lecture detection
 
@@ -138,10 +144,34 @@ class MohdZeeshanSaifi:
 ### 📱 Mobile Attendance API
 **Zero-hardware instructor-side recognition**
 
-
 `REST API` `Milvus` `Docker` `Python`
 
-📲 **No hardware** · Portable fallback
+📲 **Multi-template enrollment** · Fixes lighting-mismatch false negatives · Portable fallback
+
+</td>
+</tr>
+<tr>
+<td width="33%" align="center">
+
+### 🗣️ NL2SQL Voice Assistant
+**Voice-driven enterprise data querying**
+
+`vLLM` `Qwen3-4B` `Rasa` `Reranking` `FastAPI`
+
+🎙️ **Speech → SQL → Speech** · Schema-aware generation · Intent routing via Rasa
+
+</td>
+<td width="33%" align="center">
+
+### 📚 RAG Document Assistant
+**Fully local, privacy-first document Q&A**
+
+`vLLM` `Milvus` `FastAPI` `Docker`
+
+🔒 **Zero cloud dependency** · 150K-token context · Semantic search over PDFs & notes
+
+</td>
+<td width="33%" align="center">
 
 </td>
 </tr>
