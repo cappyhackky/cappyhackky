@@ -50,7 +50,7 @@ class MohdZeeshanSaifi:
 | 🎯 Metric | 📊 Value |
 |---|---|
 | Face Recognition Accuracy | **98%** in uncontrolled production environments |
-| Face Embeddings in Milvus DB | **80,000+** with sub-second lookup latency |
+| Face Embeddings in Milvus DB | **90,000+** with sub-second lookup latency |
 | Concurrent Camera Streams | **20+** CCTV / PTZ / Mobile feeds simultaneously |
 | Students Served | **~15,000** across university campuses |
 | Hardware | **NVIDIA DGX A100** (TensorRT FP16) |
